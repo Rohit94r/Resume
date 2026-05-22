@@ -1,0 +1,206 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%----------MARGINS----------
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.9in}
+\addtolength{\textheight}{1.82in}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%----------SECTION FORMAT----------
+\titleformat{\section}{
+\vspace{-5pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%----------CUSTOM COMMANDS----------
+
+\newcommand{\resumeItem}[1]{
+\item\small{{#1 \vspace{-1pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{-3pt}\item
+\begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+\textbf{#1} & \textbf{\small #2} \\
+\textit{\small #3} & \textit{\small #4} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[4]{
+\vspace{-3pt}\item
+\begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+\textbf{#1} \small{| \href{#2}{Live Link} | \href{#3}{GitHub}} & \textbf{\small #4} \\
+\end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+
+{\Huge \scshape Rohit Jadhav} \\
+
+\vspace{2pt}
+
+AI SaaS Full Stack Developer \\
+
+\vspace{2pt}
+
+Mumbai, Maharashtra \\
+
+\vspace{4pt}
+
+\small
+\href{tel:+918459262203}{+91-8459262203} ~|~
+\href{mailto:rjdhav67@gmail.com}{rjdhav67@gmail.com} ~|~
+\href{https://www.linkedin.com/in/rohit-jadhav94}{LinkedIn} ~|~
+\href{https://github.com/Rohit94r}{GitHub} ~|~
+\href{https://www.rohitjadhav.online/}{Portfolio} ~|~
+\href{https://leetcode.com/u/RohitJadhav94}{LeetCode}
+
+\end{center}
+
+\vspace{-10pt}
+
+%-----------EDUCATION-----------
+
+\section{EDUCATION}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Atharva College Of Engineering}{2025 -- 2029}
+{B.E. in Electronics and Computer Science}{Mumbai}
+
+\resumeSubHeadingListEnd
+
+\vspace{-8pt}
+
+%-----------EXPERIENCE-----------
+
+\section{EXPERIENCE}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Bluestock Fintech}{May 2025 -- Jul 2025}
+{Software Development Engineer Intern}{Remote}
+
+\resumeItemListStart
+\resumeItem{Worked on fintech web applications using React.js, Node.js, and REST APIs.}
+\resumeItem{Built scalable frontend and backend features while improving application responsiveness and workflows.}
+\resumeItem{Worked on authentication systems, API integration, debugging, and deployment tasks.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Freelance Full Stack Developer}{2024 -- Present}
+{Self Employed}{Remote}
+
+\resumeItemListStart
+\resumeItem{Built full-stack SaaS platforms and MERN stack applications using Next.js, React.js, Node.js, and MongoDB.}
+\resumeItem{Developed CRM systems, automation dashboards, and responsive business platforms using Python and Node.js.}
+\resumeItem{Created backend APIs, authentication systems, admin dashboards, and AI-powered web applications for clients.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\vspace{-8pt}
+
+%-----------PROJECTS-----------
+
+\section{PROJECTS}
+
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{Apply – AI Job Application SaaS}
+{https://apply.neexmeet.com}
+{https://github.com/Rohit94r/Apply-Saas}
+{May 2025}
+
+\resumeItemListStart
+\resumeItem{Built an AI-powered SaaS platform focused on helping students and professionals create ATS-optimized resumes and improve job application workflows.}
+\resumeItem{Implemented resume customization based on job descriptions, AI-generated resume improvements, interview preparation strategies, and hiring guidance using OpenAI APIs.}
+\resumeItem{Developed using Next.js, TypeScript, MongoDB, Tailwind CSS, authentication systems, and modern SaaS architecture.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{NeexMeet – AI Workspace, Meeting \& Collaboration Platform}
+{https://neexmeet.com}
+{https://github.com/Rohit94r/NeexMeet-Saas}
+{Feb 2025}
+
+\resumeItemListStart
+\resumeItem{Developed an AI-powered workspace and collaboration platform for meetings, rooms, tasks, attendance, chats, and workflow management.}
+\resumeItem{Implemented AI meeting summaries, transcript processing, Groq/OpenAI integrations, video meetings, room chat systems, and workspace collaboration features.}
+\resumeItem{Built using Next.js App Router, TypeScript, Better Auth, Neon PostgreSQL, Drizzle ORM, Stream Video, tRPC, Inngest, and Tailwind CSS.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{ApnaAI – AI Customer Support SaaS}
+{https://apnaai.online}
+{https://github.com/Rohit94r/Ai-Customer-Support}
+{Nov 2024}
+
+\resumeItemListStart
+\resumeItem{Created a no-code AI chatbot SaaS platform that enables businesses to integrate automated customer support into websites.}
+\resumeItem{Implemented AI-powered customer query handling, embeddable chatbot systems, and dashboard-based business management workflows.}
+\resumeItem{Built using Next.js, React.js, MongoDB, Tailwind CSS, and AI APIs with focus on scalability and usability.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\vspace{-2pt}
+
+%-----------TECHNICAL SKILLS-----------
+
+\section{TECHNICAL SKILLS}
+
+\small{
+\textbf{Languages:} Java, JavaScript, TypeScript, Python, SQL \\
+\textbf{Frontend:} React.js, Next.js, Tailwind CSS, HTML5, CSS3 \\
+\textbf{Backend:} Node.js, Express.js, REST APIs, Authentication, MERN Stack, tRPC \\
+\textbf{Database:} MongoDB, PostgreSQL, Prisma ORM, Drizzle ORM \\
+\textbf{Tools:} Git, GitHub, Postman, Vercel, Render, Netlify \\
+\textbf{Core Concepts:} DSA, SaaS Development, AI Integration, Prompt Engineering, Responsive Design
+}
+
+\vspace{-2pt}
+
+%-----------ACHIEVEMENTS-----------
+
+\section{ACHIEVEMENTS}
+
+\resumeItemListStart
+\resumeItem{6x National Level Hackathon Winner across multiple college and startup hackathons.}
+\resumeItem{Participated in 15+ national-level hackathons focused on AI, SaaS, and full-stack development.}
+\resumeItem{Google Student Ambassador at Atharva College Of Engineering (2025).}
+\resumeItem{Built and deployed multiple AI-powered SaaS platforms with production-level deployment and real-world usage.}
+\resumeItemListEnd
+
+\end{document}
